@@ -14,5 +14,10 @@ We are going to describe the high-level architecture of our software system. We 
 
 **Authentication:**
 
+# AUTHENTICATION DIAGRAM WILL BE HERE SOON!!!
+         The diagram above shows the authentication of a user's account,
+         where the user would have to sign up or sign in by entering the required
+         details so that they can log into our system.
+
       
 
