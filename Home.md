@@ -1,1 +1,2 @@
-Welcome to the Software-Organizer wiki!
+Welcome to **Wits Software Organiser** where we will be designing and implementing the Kanban-based platform for
+organizing large software projects, in the vein of Taiga or Trello.
