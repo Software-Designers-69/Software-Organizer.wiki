@@ -12,9 +12,8 @@ We are going to describe the high-level architecture of our software system. We 
        This view gives the dynamic view of objects, it also defines states for each object
        and how objects transition between states.
 
-**Authentication:**
+![stateDiagram](https://user-images.githubusercontent.com/101192548/186479640-22f54cd6-5df9-4d81-ba69-a00e7773b96c.png)
 
-# AUTHENTICATION DIAGRAM WILL BE HERE SOON!!!
          The diagram above shows the authentication of a user's account,
          where the user would have to sign up or sign in by entering the required
          details so that they can log into our system.
