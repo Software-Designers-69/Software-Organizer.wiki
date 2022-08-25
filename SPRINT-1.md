@@ -9,6 +9,7 @@ We are going to describe the high-level architecture of our software system. We 
          we used two diagrams for this view, which are:
 
 * **State Diagram**
+
        This view gives the dynamic view of objects, it also defines states for each object
        and how objects transition between states.
 
