@@ -223,6 +223,8 @@ of the programmer.
   separately deployed, independent service components.
 * Reduces the complexity of software and makes their maintenance and updating easier.
 
+![microService](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/microservice.drawio.png)
+
 
           
 
