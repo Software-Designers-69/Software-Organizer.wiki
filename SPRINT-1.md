@@ -70,19 +70,47 @@ We are going to describe the high-level architecture of our software system. We 
             These diagrams show a series of actions or flow of control in a system 
             similar to a flowchart or a data flow diagram.
 
-            Authentication:
+            **Authentication**:
 
             The diagram below shows the authentication of a user's account,
             where the user would have to sign up or sign in by entering the required
             details so that they can log into our system.
 ![activityAUTH](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Process%20View/activityDiagram.png)
 
-          Become A Team Admin:
+**          Become A Team Admin:**
           The diagram below shows how the user creates a dev Team if they want to 
-          create one. It shows that they have to click the 'Create Team' button,enter
+          create one. It shows that they have to click the 'Create Team' button, enter
           the required details for creating a team, and then confirm that they
           want to create a dev Team.
 ![createTeam](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Process%20View/activityDiagramCREATE.drawio.png)
+
+**          Join A dev Team:**
+          The diagram below shows how the user joins another dev Team if they want 
+          to join one. It shows that the user will get an invite or request to 
+          join a dev Team, the Team Admin will either send an invitation to the
+          user, then the user will accept, or the Team Admin will approve or not
+          the request made by another user that they want to join the Team.
+
+![activityJOIN](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Process%20View/activityDiagramJOIN.drawio.png)
+
+* **Sequence Diagram**
+
+  This diagram shows how components and objects in a system interact
+  over time. It shows object interactions arranged in time sequence in the field of 
+  software engineering.
+  It depicts the objects involved in the scenario and the sequence of messages 
+  exchanged between the 
+  objects needed to carry out the functionality of the scenario
+
+  **Registration**:
+
+  The diagram below shows how our system will register a new user, they would have
+  to input the required details, then the system will validate their inputs,
+  if they are valid they will be added to our database and if not,
+  the system will display an error to the user.
+
+![SequenceRegister](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Process%20View/registerSequence.drawio.png)
+          
 
            
 
