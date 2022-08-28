@@ -102,21 +102,21 @@ We are going to describe the high-level architecture of our software system. We 
   exchanged between the 
   objects needed to carry out the functionality of the scenario
 
-  Registration:
+         Registration:
 
-  The diagram below shows how our system will register a new user, they would have
-  to input the required details, then the system will validate their inputs,
-  if they are valid they will be added to our database and if not,
-  the system will display an error to the user.
+          The diagram below shows how our system will register a new user, they would have
+          to input the required details, then the system will validate their inputs,
+          if they are valid they will be added to our database and if not,
+          the system will display an error to the user.
 
 ![SequenceRegister](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Process%20View/registerSequence.drawio.png)
 
-   Login:
+        Login:
 
-   The diagram below shows how the user will log into our system, the user would 
-   again input the required details, and the system will verify the user's inputs and
-   check into our database if the user once signed up. If they are not, it will 
-   display an error to the user on what the error is.
+         The diagram below shows how the user will log into our system, the user would 
+         again input the required details, and the system will verify the user's inputs and
+         check into our database if the user once signed up. If they are not, it will 
+         display an error to the user on what the error is.
 
 ![SequenceLogin](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Process%20View/finaleLoginSeq.drawio.png)
           
