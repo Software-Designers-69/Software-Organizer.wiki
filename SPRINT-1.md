@@ -119,6 +119,13 @@ of the programmer.
          display an error to the user on what the error is.
 
 ![SequenceLogin](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Process%20View/finaleLoginSeq.drawio.png)
+
+        Join OR Create A dev Team:
+      
+         The Sequence diagram below shows how the user will create or join a dev Team
+         of their choice.
+
+![SequenceCreateJoin](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Process%20View/SequenceJOIN_CREATE.png)
           
 
            
