@@ -13,11 +13,18 @@ We are going to describe the high-level architecture of our software system. We 
        This view gives the dynamic view of objects, it also defines states for each object
        and how objects transition between states.
 
-![stateDiagram](https://user-images.githubusercontent.com/101192548/186479640-22f54cd6-5df9-4d81-ba69-a00e7773b96c.png)
+![stateDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Logical%20View/stateDiagram.png)
 
          The diagram above shows the authentication of a user's account,
          where the user would have to sign up or sign in by entering the required
          details so that they can log into our system.
+
+![stateDiagramCREATE](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Logical%20View/stateDiagramCREATE.png)
+
+          The diagram above shows how the user creates a dev Team if they want to 
+          create one. It shows that they have to click 'Create Team' button, enter
+          the required details for creating a team and then confirming that they
+          want to create a dev Team.
 
       
 
