@@ -53,9 +53,11 @@ We are going to describe the high-level architecture of our software system. We 
            development.
 ![ComponentDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Development%20View/final_componentDiagram.png)
 
-The diagram above shows what happens when the user search for a dev Team the want
-to join, how would they be approved after requesting to join a group, and last but not least it shows what happens when the user want to sign in
-or sign up into our system, how the authentication is going to be managed.
+             The diagram above shows what happens when the user search for a dev Team 
+             the want to join, how would they be approved after requesting to join a 
+             group, and last but not least it shows what happens when the user wants 
+             to sign in or sign up into our system, how the authentication is going 
+             to be managed.
            
 
       
