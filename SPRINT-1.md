@@ -221,6 +221,7 @@ of the programmer.
 
 * We used **Microservices** because it divides a system into a number of
   separately deployed, independent service components.
+* Reduces the complexity of software and makes their maintenance and updating easier.
 
 
           
