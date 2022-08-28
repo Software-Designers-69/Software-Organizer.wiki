@@ -1,4 +1,4 @@
-# HIGH-LEVEL ARCHITECTURE
+# 1) HIGH-LEVEL ARCHITECTURE
 
 ## _UML DIAGRAMS_
 
@@ -149,6 +149,80 @@ of the programmer.
        interactions between them.  
 
 ![UseCaseDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Scenario/UseCaseDiagram.drawio.png)
+
+# 2) ARCHITECTURAL STYLES
+
+## The Architectural Styles We Used:
+
+ ### 1. Multi-Tier Architecture
+
+* We used this client-server architecture because the presentation, application processing
+  and data management functions are physically separated, it's extended to a 3-tier model.
+
+* We also used it for **faster development** where each tier can be developed
+  simultaneously by different teams, an organization can bring the 
+  application to market faster and programmers can use the best
+  languages and tools for each tier.
+* It was also because it was easier to maintain, there is improved 
+  **scalability**, improved **security** because the presentation tier
+  and data tier can't communicate directly, preventing
+  malicious exploits.
+
+### **In our web application, the tiers have different names but perform similar functions:**
+
+      - The WEB SERVER is the presentation tier and provides the user interface.
+        In our web application, this is where the user adds products to the
+        shopping cart, adds products to sell in our webstore, adds product details and 
+        their specification and adds payment details or
+        creates an account. 
+        This was developed using HTML, CSS, and Javascript.
+
+      - The APPLICATION SERVER corresponds to the middle tier, housing the 
+        business logic used to process user inputs. this is the tier that 
+        queries the inventory database to return product availability, or
+        adds details to a customer's profile. This layer is often developed using
+        React and Javascript.
+ 
+      - The DATABASE SERVER is the data or backend tier of a web application.
+        It runs on database management software, which is Firebase.
+
+### 2. Model-View-Controller
+
+* We used this architecture because it helps you break up the frontend and backend
+  code into separate components.
+  In this way, it is much easier to manage and make changes to either side without
+  them interfering with each other.
+
+* This architecture is also easy to modify and low coupling where components
+  are separate, interact only through specific interfaces
+
+**We have 3 components for Model-View-Controller which are:**
+  - **MODEL** - manages data and system logic
+     * Firebase
+  - **VIEW** - HTML and CSS rendered on the client's browser
+  - **CONTROLLER** - The brains of the application that controls how data is displayed
+                     which is a Javascript script passed from the server to the client.
+
+
+### 3. Microkernel Architecture
+
+* We used **Microkernel Architecture** because it allows you to add 
+  additional application features as plug-ins to the core application,
+  providing extensibility as well as feature separation and isolation.
+
+* Also **Microkernel** systems lend themselves to better performance.
+
+### React Libraries
+* CORE SYSTEM is React itself and any core libraries.
+* Libraries like Routing, Code formatting(Prettier),
+  State Management and Links 
+
+### 4. Microservices
+
+* We used **Microservices** because it divides a system into a number of
+  separately deployed, independent service components.
+
+
           
 
 
