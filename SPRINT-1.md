@@ -10,8 +10,8 @@ We are going to describe the high-level architecture of our software system. We 
 
 * **State Diagram**
 
-       This view gives the dynamic view of objects, it also defines states for each object
-       and how objects transition between states.
+       This view gives the dynamic view of objects, it also defines states for each 
+       object and how objects transition between states.
 
 ![stateDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Logical%20View/stateDiagram.png)
 
@@ -34,8 +34,11 @@ We are going to describe the high-level architecture of our software system. We 
            user, then the user will accept, or the Team Admin will approve or not
            the request made by another user that they want to join the Team.
 
-            
-
+* **Class Diagram**       
+          This diagram describes the types of objects in the system and the different 
+          kinds of relationships that exist among them. It is used to construct and 
+          visualize the object model design of the system.
+![ClassDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Logical%20View/classDiagram.png)
            
 
       
