@@ -67,7 +67,7 @@ We are going to describe the high-level architecture of our software system. We 
 
 * **Activity Diagram**
  
-            This diagrams show a series of actions or flow of control in a system 
+            These diagrams show a series of actions or flow of control in a system 
             similar to a flowchart or a data flow diagram.
 
             Authentication:
@@ -76,6 +76,13 @@ We are going to describe the high-level architecture of our software system. We 
             where the user would have to sign up or sign in by entering the required
             details so that they can log into our system.
 ![activityAUTH](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Process%20View/activityDiagram.png)
+
+          Become A Team Admin:
+          The diagram below shows how the user creates a dev Team if they want to 
+          create one. It shows that they have to click the 'Create Team' button,enter
+          the required details for creating a team, and then confirm that they
+          want to create a dev Team.
+![createTeam](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Process%20View/activityDiagramCREATE.drawio.png)
 
            
 
