@@ -126,6 +126,34 @@ of the programmer.
          of their choice.
 
 ![SequenceCreateJoin](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Process%20View/SequenceJOIN_CREATE.png)
+
+###    d) Physical View
+
+ This view is concerned with the physical distribution of the system, as well as
+ the physical connections between distributed parts.
+
+* **Deployment Diagram**
+
+        These diagram model the physical deployment of artifacts(software components)
+        on nodes (hardware components).
+
+![DeploymentDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Physical%20View/DeploymentDiagram.drawio.png)
+
+###    e) Scenarios
+
+ This view describe the system's architecture through use cases
+
+* **Use Case Diagram**
+
+       This diagram maps the interactions between users and systems to show the 
+       interactions between them.  
+
+![UseCaseDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Scenario/UseCaseDiagram.drawio.png)
+          
+
+
+           
+
           
 
            
