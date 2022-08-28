@@ -29,7 +29,10 @@ We are going to describe the high-level architecture of our software system. We 
 ![stateDiagramJOIN](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Logical%20View/stateDiagramJOIN.png)
 
            The diagram above shows how the user joins another dev Team if they want 
-           to join one.
+           to join one. It shows that the user will get an invite or request to 
+           join a dev Team, the Team Admin will either send an invitation to the
+           user, then the user will accept, or the Team Admin will approve or not
+           the request made by another user that they want to join the Team.
 
             
 
