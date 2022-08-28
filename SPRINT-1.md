@@ -39,6 +39,17 @@ We are going to describe the high-level architecture of our software system. We 
           kinds of relationships that exist among them. It is used to construct and 
           visualize the object model design of the system.
 ![ClassDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Logical%20View/classDiagram.png)
+
+###    b) Development View
+           This view is concerned with software administration from the point of view 
+           of the programmer.
+
+* **Component Diagram**
+           This diagram shows how different components in a system interact. This 
+           diagram is drawn to help model implementation details and double-check 
+           that every aspect of the system's required functions is covered by planned 
+           development.
+![ComponentDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Development%20View/final_componentDiagram.png)
            
 
       
