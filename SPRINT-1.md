@@ -168,7 +168,7 @@ of the programmer.
   and data tier can't communicate directly, preventing
   malicious exploits.
 
-### **In our web application, the tiers have different names but perform similar functions:**
+**In our web application, the tiers have different names but perform similar functions:**
 
       - The WEB SERVER is the presentation tier and provides the user interface.
         In our web application, this is where the user adds products to the
