@@ -22,9 +22,18 @@ We are going to describe the high-level architecture of our software system. We 
 ![stateDiagramCREATE](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Logical%20View/stateDiagramCREATE.png)
 
           The diagram above shows how the user creates a dev Team if they want to 
-          create one. It shows that they have to click 'Create Team' button, enter
-          the required details for creating a team and then confirming that they
+          create one. It shows that they have to click the 'Create Team' button,enter
+          the required details for creating a team, and then confirm that they
           want to create a dev Team.
+
+![stateDiagramJOIN](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Logical%20View/stateDiagramJOIN.png)
+
+           The diagram above shows how the user joins another dev Team if they want 
+           to join one.
+
+            
+
+           
 
       
 
