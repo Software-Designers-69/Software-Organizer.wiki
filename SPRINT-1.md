@@ -211,7 +211,7 @@ of the programmer.
 
 * Also **Microkernel** systems lend themselves to better performance.
 
-### React Libraries
+**React Libraries**
 * CORE SYSTEM is React itself and any core libraries.
 * Libraries like Routing, Code formatting(Prettier),
   State Management and Links 
