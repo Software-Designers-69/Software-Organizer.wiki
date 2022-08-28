@@ -171,16 +171,15 @@ of the programmer.
 **In our web application, the tiers have different names but perform similar functions:**
 
       - The WEB SERVER is the presentation tier and provides the user interface.
-        In our web application, this is where the user adds products to the
-        shopping cart, adds products to sell in our webstore, adds product details and 
-        their specification and adds payment details or
-        creates an account. 
+        In our web application, this is where the user joins the dev Team they want
+        , create the dev Team, adds dev Team details and 
+        team members. 
         This was developed using HTML, CSS, and Javascript.
 
       - The APPLICATION SERVER corresponds to the middle tier, housing the 
         business logic used to process user inputs. this is the tier that 
-        queries the inventory database to return product availability, or
-        adds details to a customer's profile. This layer is often developed using
+        queries the dev Team database to return all the dev Team in our system, or
+        adds details to a user's profile. This layer is often developed using
         React and Javascript.
  
       - The DATABASE SERVER is the data or backend tier of a web application.
@@ -193,7 +192,7 @@ of the programmer.
   In this way, it is much easier to manage and make changes to either side without
   them interfering with each other.
 
-* This architecture is also easy to modify and low coupling where components
+* This architecture is also easy to modify and has low coupling where components
   are separate, interact only through specific interfaces
 
 **We have 3 components for Model-View-Controller which are:**
