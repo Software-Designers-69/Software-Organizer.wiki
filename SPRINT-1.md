@@ -34,7 +34,8 @@ We are going to describe the high-level architecture of our software system. We 
            user, then the user will accept, or the Team Admin will approve or not
            the request made by another user that they want to join the Team.
 
-* **Class Diagram**       
+* **Class Diagram**  
+     
           This diagram describes the types of objects in the system and the different 
           kinds of relationships that exist among them. It is used to construct and 
           visualize the object model design of the system.
@@ -45,11 +46,16 @@ We are going to describe the high-level architecture of our software system. We 
            of the programmer.
 
 * **Component Diagram**
+
            This diagram shows how different components in a system interact. This 
            diagram is drawn to help model implementation details and double-check 
            that every aspect of the system's required functions is covered by planned 
            development.
 ![ComponentDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Development%20View/final_componentDiagram.png)
+
+The diagram above shows what happens when the user search for a dev Team the want
+to join, how would they be approved after requesting to join a group, and last but not least it shows what happens when the user want to sign in
+or sign up into our system, how the authentication is going to be managed.
            
 
       
