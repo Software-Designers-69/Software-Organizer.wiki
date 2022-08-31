@@ -13,7 +13,7 @@ below we used two diagrams for this view, which are:
 This view gives the dynamic view of objects, it also defines states for each 
 object and how objects transition between states.
 
-![stateDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Logical%20View/stateDiagram.png)
+![stateDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Logical%20View/stateDiagram.png)
 
          The diagram above shows the authentication of a user's account,
          where the user would have to sign up or sign in by entering the required
