@@ -19,14 +19,14 @@ object and how objects transition between states.
          where the user would have to sign up or sign in by entering the required
          details so that they can log into our system.
 
-![stateDiagramCREATE](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Logical%20View/stateDiagramCREATE.png)
+![stateDiagramCREATE](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Logical%20View/stateDiagramCREATE.png)
 
           The diagram above shows how the user creates a dev Team if they want to 
           create one. It shows that they have to click the 'Create Team' button,enter
           the required details for creating a team, and then confirm that they
           want to create a dev Team.
 
-![stateDiagramJOIN](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Logical%20View/stateDiagramJOIN.png)
+![stateDiagramJOIN](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Logical%20View/stateDiagramJOIN.png)
 
            The diagram above shows how the user joins another dev Team if they want 
            to join one. It shows that the user will get an invite or request to 
@@ -39,7 +39,7 @@ object and how objects transition between states.
 This diagram describes the types of objects in the system and the different 
 kinds of relationships that exist among them. It is used to construct and 
 visualize the object model design of the system.
-![ClassDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Logical%20View/classDiagram.png)
+![ClassDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Logical%20View/classDiagram.png)
 
 ###    b) Development View
 This view is concerned with software administration from the point of view 
@@ -51,9 +51,9 @@ of the programmer.
            the diagram is drawn to help model implementation details and double-check 
            that every aspect of the system's required functions is covered by planned 
            development.
-![ComponentDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Development%20View/final_componentDiagram.png)
+![ComponentDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Development%20View/final_componentDiagram.png)
 
-             The diagram above shows what happens when the user search for a dev Team 
+             The diagram above shows what happens when the user searches for a dev Team 
              the want to join, how would they be approved after requesting to join a 
              group, and last but not least it shows what happens when the user wants 
              to sign in or sign up into our system, how the authentication is going 
@@ -75,7 +75,7 @@ of the programmer.
             The diagram below shows the authentication of a user's account,
             where the user would have to sign up or sign in by entering the required
             details so that they can log into our system.
-![activityAUTH](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Process%20View/activityDiagram.png)
+![activityAUTH](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Process%20View/activityDiagram.png)
 
           Become A Team Admin:
           The diagram below shows how the user creates a dev Team if they want to 
@@ -91,7 +91,7 @@ of the programmer.
           user, then the user will accept, or the Team Admin will approve or not
           the request made by another user that they want to join the Team.
 
-![activityJOIN](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Process%20View/activityDiagramJOIN.drawio.png)
+![activityJOIN](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Process%20View/activityDiagramJOIN.drawio.png)
 
 * **Sequence Diagram**
 
@@ -109,7 +109,7 @@ of the programmer.
           if they are valid they will be added to our database and if not,
           the system will display an error to the user.
 
-![SequenceRegister](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Process%20View/registerSequence.drawio.png)
+![SequenceRegister](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Process%20View/registerSequence.drawio.png)
 
         Login:
 
@@ -118,14 +118,14 @@ of the programmer.
          check into our database if the user once signed up. If they are not, it will 
          display an error to the user on what the error is.
 
-![SequenceLogin](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Process%20View/finaleLoginSeq.drawio.png)
+![SequenceLogin](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Process%20View/finaleLoginSeq.drawio.png)
 
         Join OR Create A dev Team:
       
          The Sequence diagram below shows how the user will create or join a dev Team
          of their choice.
 
-![SequenceCreateJoin](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Process%20View/SequenceJOIN_CREATE.png)
+![SequenceCreateJoin](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Process%20View/SequenceJOIN_CREATE.png)
 
 ###    d) Physical View
 
@@ -137,18 +137,18 @@ of the programmer.
         These diagram model the physical deployment of artifacts(software components)
         on nodes (hardware components).
 
-![DeploymentDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Physical%20View/DeploymentDiagram.drawio.png)
+![DeploymentDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Physical%20View/DeploymentDiagram.drawio.png)
 
 ###    e) Scenarios
 
- This view describe the system's architecture through use cases
+ This view describes the system's architecture through use cases
 
 * **Use Case Diagram**
 
        This diagram maps the interactions between users and systems to show the 
        interactions between them.  
 
-![UseCaseDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Scenario/UseCaseDiagram.drawio.png)
+![UseCaseDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Scenario/UseCaseDiagram.drawio.png)
 
 # 2) ARCHITECTURAL STYLES
 
@@ -222,7 +222,7 @@ of the programmer.
   separately deployed, independent service components.
 * Reduces the complexity of software and makes their maintenance and updating easier.
 
-![microService](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/microservice.drawio.png)
+![microService](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/microservice.drawio.png)
 
 
           
