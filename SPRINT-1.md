@@ -1,4 +1,39 @@
-# 1) HIGH-LEVEL ARCHITECTURE
+# 1) OVERVIEW
+
+This was the first sprint planning meeting with the client. We discussed the requirements that needed to be met within sprint 1. We are working on an online project and team managing platform. This will be something like Trello, Taiga or Asana
+
+### Success Criteria
+We need to meet all the client’s requirements within this sprint
+
+### User Stories
+1. As a user, I want to be able to login so that I can use the platform
+2. As a user, I want to be able sign up and receive confirmation of my account so that I can begin using the platform
+3. As a user, I want to be able to create a project so that I can begin working on it
+4. As a user, I want to be able to see all the projects I am currently working on so that I can switch between them
+5. As a user, I want to be able to delete a project once I am done working with it
+
+### User Acceptance Tests
+1. Given that I am a user, when I login successfully then I must be able to start using the platform
+2. Given that I am a user, when I sign up successfully then I must receive a confirmation email of my account and be able to start using the platform
+3. Given that I am a user, when I click on the add button then I must be able to create a new project and begin working on it
+4. Given that I am a user, when I am logged then I must be able to see all the projects I am currently working on
+5. Given that I am a user, when I am done with a project then I must be able to delete it
+
+### Requirements
+• Allow existing users to login and access the platform
+
+• Allow new users to create accounts and access the platform
+
+• Allow users to create new projects
+
+• Allow users to see all the projects they’re currently working on
+
+• Allow users to delete existing projects
+
+• Create databases for uniform data and real time feedback
+
+
+# 2) HIGH-LEVEL ARCHITECTURE
 
 ## _UML DIAGRAMS_
 
@@ -150,7 +185,7 @@ of the programmer.
 
 ![UseCaseDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Scenario/UseCaseDiagram.drawio.png)
 
-# 2) ARCHITECTURAL STYLES
+# 3) ARCHITECTURAL STYLES
 
 ## The Architectural Styles We Used:
 
@@ -225,14 +260,26 @@ of the programmer.
 ![microService](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/microservice.drawio.png)
 
 
-          
+# 4) VIEWPOINTS
+
+This section presents our catalogue of five core viewpoints for information systems architecture: the Context, Functional, Information, Development, Deployment, and Operational viewpoints.
 
 
-           
+### Context
+Allows users to view their projects and teams by just loading up the page. These projects and teams' details are stored in a Firebase database hosted by Google Firebase. That is the backend data tier of the site. The site fetches the necessary data for whichever context it is in. User authentication is also enabled due to Firebase Authentication. The users can then sign up or login and work on existing projects or create new ones and teams. The data is rendered on the site in real time so the user is always up to date.
 
-          
+### Functional
+The performance is good, as once the requested data is loaded up, it is stored on the local state. This cuts the time of information requests down significantly. Due to using Google’s backend, the site is also secure as the routing to pages are than the home, login and sign up page require authorized access. The site deals with the tasks it’s required namely, logging in, signing in, viewing, creating and managing projects and teams, rather well. There are no performance bottlenecks even as the database grows. It is designed to scale well.
 
-           
+### Information
+The site only requires three instances of external data, that being who is logged in and the teams and projects they are currently involved in. All the other information and data is managed and distributed on the local site. 
 
-      
+### Development
+Test-driven development is in play here. The user stories gathered all have a success criteria. This enables the developers to be mindful of not only the solution needed but how it needs to be delivered. Each task is worked on in its own branch and only when the code has been thoroughly tested and peer reviewed, a pull request is initiated to merge the feature to the main branch. This reduces the likeliness of errors and bugs.
+
+### Deployment
+The site is run on local machines for now. In full deployment it shall be run on a server that is accessible to anyone anywhere in the world. This can be accomplished by Google Firebase as it does enable secure hosting.
+
+### Operational
+The site is fully autonomous. It was designed to require minimal to none human administration. All the processes and information gathering and passing are all event driven.
 
