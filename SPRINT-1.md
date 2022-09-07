@@ -1,6 +1,6 @@
 # 1) OVERVIEW
 
-This was the first sprint planning meeting with the client. We discussed the requirements that needed to be met within sprint 1. We are working on an online project and team managing platform. This will be something like Trello, Taiga or Asana
+This was the first sprint planning meeting with the client. We discussed the requirements that needed to be met within sprint 1. We are working on an online project and team managing platform. This will be something like Trello, Taiga or Asana. All our meetings can be accessed [here](https://witscloud.sharepoint.com/:f:/s/SDProject162/Em5-wd8YdsNOku5Iy4hM0g0BbfcMPxXBUJomxssg-OJf4A?e=Jq4wn0). Our project task board can be accessed [here](https://tree.taiga.io/project/tiisetso-wits-software-organiser/kanban)
 
 ### Success Criteria
 We need to meet all the client’s requirements within this sprint
