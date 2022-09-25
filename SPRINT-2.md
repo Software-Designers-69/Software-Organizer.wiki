@@ -1,35 +1,34 @@
 # 1) OVERVIEW
 
-This was the first sprint planning meeting with the client. We discussed the requirements that needed to be met within sprint 1. We are working on an online project and team managing platform. This will be something like Trello, Taiga or Asana.
+This was the second sprint planning meeting with the client. We discussed the requirements that needed to be met within sprint 2. We are working on an online project and team managing platform. This will be something like Trello, Taiga or Asana.
+
 ### Success Criteria
 We need to meet all the client’s requirements within this sprint
 
 ### User Stories
-1. As a user, I want to be able to log in so that I can use the platform
-2. As a user, I want to be able to sign up and receive confirmation of my account so that I can begin using the platform
-3. As a user, I want to be able to create a project so that I can begin working on it
-4. As a user, I want to be able to see all the projects I am currently working on so that I can switch between them
-5. As a user, I want to be able to delete a project once I am done working with it
+1. As a user, I want to be able to create a user story so that I can keep track of the things I need to do
+2. As a user, I want to be able to send an email to the dev team so I can query things
+3. As a user, I want to be able to create a new password if I’ve forgotten my old one
+4. As a user, I want to be able to add a wiki to my project so I can know what it is about
+5. As a user, I want to be able to log out when I’m done doing my work so no one else can access my work
 
 ### User Acceptance Tests
-1. Given that I am a user, when I log in successfully then I must be able to start using the platform
-2. Given that I am a user, when I sign up successfully then I must receive a confirmation email of my account and be able to start using the platform
-3. Given that I am a user, when I click on the add button then I must be able to create a new project and begin working on it
-4. Given that I am a user, when I am logged then I must be able to see all the projects I am currently working on
-5. Given that I am a user, when I am done with a project then I must be able to delete it
+1. Given that I am a user, when I want to keep track of a task then I must be able to create a user story
+2. Given that I am a user, when I want to query anything on the site then I must be able to send the dev team an email
+3. Given that I am a user, when I’ve forgotten my password then I must be able to reset it and create a new one
+4. Given that I am a user, when I want to add details about my project then I must be able to add a wiki
+5. Given that I am a user, when I am done with my work then I must be able to log out of my account
 
 ### Requirements
-• Allow existing users to log in and access the platform
+• Allow users to add user stories per project and view existing user stories
 
-• Allow new users to create accounts and access the platform
+• Allow all users to send emails to the dev team
 
-• Allow users to create new projects
+• Allow users to reset their password and update it
 
-• Allow users to see all the projects they’re currently working on
+• Allow users to add details to project
 
-• Allow users to delete existing projects
-
-• Create databases for uniform data and real time feedback
+• Allow users to log out of their accounts
 
 
 # 2) HIGH-LEVEL ARCHITECTURE
