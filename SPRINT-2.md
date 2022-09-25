@@ -46,20 +46,20 @@ below we used two diagrams for this view, which are:
 This view gives the dynamic view of objects, it also defines states for each 
 object and how objects transition between states.
 
-![stateDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Logical%20View/stateDiagram.png)
+![stateDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint2_UML/UML_Diagrams/Logical%20View/stateDiagram.png)
 
          The diagram above shows the authentication of a user's account,
          where the user would have to sign up or sign in by entering the required
          details so that they can log into our system.
 
-![stateDiagramCREATE](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Logical%20View/stateDiagramCREATE.png)
+![stateDiagramCREATE](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint2_UML/UML_Diagrams/Logical%20View/stateDiagramCREATE.png)
 
           The diagram above shows how the user creates a dev Team if they want to 
           create one. It shows that they have to click the 'Create Team' button, enter
           the required details for creating a team, and then confirm that they
           want to create a dev Team.
 
-![stateDiagramJOIN](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Logical%20View/stateDiagramJOIN.png)
+![stateDiagramJOIN](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint2_UML/UML_Diagrams/Logical%20View/stateDiagramJOIN.png)
 
            The diagram above shows how the user joins another dev Team if they want 
            to join one. It shows that the user will get an invite or request to 
@@ -72,7 +72,7 @@ object and how objects transition between states.
 This diagram describes the types of objects in the system and the different 
 kinds of relationships that exist among them. It is used to construct and 
 visualize the object model design of the system.
-![ClassDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Logical%20View/classDiagram.png)
+![ClassDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint2_UML/UML_Diagrams/Logical%20View/classDiagram.png)
 
 ###    b) Development View
 This view is concerned with software administration from the point of view 
@@ -84,7 +84,7 @@ of the programmer.
            the diagram is drawn to help model implementation details and double-check 
            that every aspect of the system's required functions is covered by planned 
            development.
-![ComponentDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Development%20View/final_componentDiagram.png)
+![ComponentDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint2_UML/UML_Diagrams/Development%20View/final_componentDiagram.png)
 
              The diagram above shows what happens when the user searches for a dev Team 
              the want to join, how would they be approved after requesting to join a 
@@ -108,14 +108,14 @@ of the programmer.
             The diagram below shows the authentication of a user's account,
             where the user would have to sign up or sign in by entering the required
             details so that they can log into our system.
-![activityAUTH](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Process%20View/activityDiagram.png)
+![activityAUTH](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint2_UML/UML_Diagrams/Process%20View/activityDiagram.png)
 
           Become A Team Admin:
           The diagram below shows how the user creates a dev Team if they want to 
           create one. It shows that they have to click the 'Create Team' button, enter
           the required details for creating a team, and then confirm that they
           want to create a dev Team.
-![createTeam](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint1_UML/UML_Diagrams/Process%20View/activityDiagramCREATE.drawio.png)
+![createTeam](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint2_UML/UML_Diagrams/Process%20View/activityDiagramCREATE.drawio.png)
 
           Join A dev Team:
           The diagram below shows how the user joins another dev Team if they want 
@@ -124,7 +124,7 @@ of the programmer.
           user, then the user will accept, or the Team Admin will approve or not
           the request made by another user that they want to join the Team.
 
-![activityJOIN](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Process%20View/activityDiagramJOIN.drawio.png)
+![activityJOIN](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint2_UML/UML_Diagrams/Process%20View/activityDiagramJOIN.drawio.png)
 
 * **Sequence Diagram**
 
@@ -142,7 +142,7 @@ of the programmer.
           if they are valid they will be added to our database and if not,
           the system will display an error to the user.
 
-![SequenceRegister](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Process%20View/registerSequence.drawio.png)
+![SequenceRegister](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint2_UML/UML_Diagrams/Process%20View/registerSequence.drawio.png)
 
         Login:
 
@@ -151,14 +151,14 @@ of the programmer.
          check into our database if the user once signed up. If they are not, it will 
          display an error to the user on what the error is.
 
-![SequenceLogin](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Process%20View/finaleLoginSeq.drawio.png)
+![SequenceLogin](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint2_UML/UML_Diagrams/Process%20View/finaleLoginSeq.drawio.png)
 
         Join OR Create A dev Team:
       
          The Sequence diagram below shows how the user will create or join a dev Team
          of their choice.
 
-![SequenceCreateJoin](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Process%20View/SequenceJOIN_CREATE.png)
+![SequenceCreateJoin](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint2_UML/UML_Diagrams/Process%20View/SequenceJOIN_CREATE.png)
 
 ###    d) Physical View
 
@@ -170,7 +170,7 @@ of the programmer.
         These diagram model the physical deployment of artifacts(software components)
         on nodes (hardware components).
 
-![DeploymentDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Physical%20View/DeploymentDiagram.drawio.png)
+![DeploymentDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint2_UML/UML_Diagrams/Physical%20View/DeploymentDiagram.drawio.png)
 
 ###    e) Scenarios
 
@@ -181,7 +181,7 @@ of the programmer.
        This diagram maps the interactions between users and systems to show the 
        interactions between them.  
 
-![UseCaseDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/Scenario/UseCaseDiagram.drawio.png)
+![UseCaseDiagram](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint2_UML/UML_Diagrams/Scenario/UseCaseDiagram.drawio.png)
 
 # 3) ARCHITECTURAL STYLES
 
@@ -255,22 +255,22 @@ of the programmer.
   separately deployed, independent service components.
 * Reduces the complexity of software and makes their maintenance and updating easier.
 
-![microService](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint1_UML/UML_Diagrams/microservice.drawio.png)
+![microService](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint2_UML/UML_Diagrams/microservice.drawio.png)
 
 
 # 4) VIEWPOINTS
 
-This section presents our catalogue of five core viewpoints for information systems architecture: the Context, Functional, Information, Development, Deployment, and Operational viewpoints.
+This section presents our catalog of five core viewpoints for information systems architecture: the Context, Functional, Information, Development, Deployment, and Operational viewpoints.
 
 
 ### Context
-Allows users to view their projects and teams by just loading up the page. These projects and teams' details are stored in a Firebase database hosted by Google Firebase. That is the backend data tier of the site. The site fetches the necessary data for whichever context it is in. User authentication is also enabled due to Firebase Authentication. The users can then sign up or login and work on existing projects or create new ones and teams. The data is rendered on the site in real time so the user is always up to date.
+Allows users to view their projects and teams by just loading up the page. These projects and teams' details are stored in a Firebase database hosted by Google Firebase. That is the backend data tier of the site. The site fetches the necessary data for whichever context it is in. User authentication is also enabled due to Firebase Authentication. The users can then sign up or log in and work on existing projects or create new ones and teams. The data is rendered on the site in real-time so the user is always up to date.
 
 ### Functional
-The performance is good, as once the requested data is loaded up, it is stored on the local state. This cuts the time of information requests down significantly. Due to using Google’s backend, the site is also secure as the routing to pages are than the home, login and sign up page require authorized access. The site deals with the tasks it’s required namely, logging in, signing in, viewing, creating and managing projects and teams, rather well. There are no performance bottlenecks even as the database grows. It is designed to scale well.
+The performance is good, as once the requested data is loaded up, it is stored in the local state. This cuts the time of information requests down significantly. Due to using Google’s backend, the site is also secure as the routing to pages are then the home, log in and sign-up pages that require authorized access. The site deals with the tasks it’s required namely, logging in, signing in, viewing, creating, and managing projects and teams, rather well. There are no performance bottlenecks even as the database grows. It is designed to scale well.
 
 ### Information
-The site only requires three instances of external data, that being who is logged in and the teams and projects they are currently involved in. All the other information and data is managed and distributed on the local site. 
+The site only requires three instances of external data, that being who is logged in and the teams and projects they are currently involved in. All the other information and data are managed and distributed on the local site. 
 
 ### Development
 Test-driven development is in play here. The user stories gathered all have success criteria. This enables the developers to be mindful of not only the solution needed but how it needs to be delivered. Each task is worked on in its own branch and only when the code has been thoroughly tested and peer-reviewed, a pull request is initiated to merge the feature to the main branch. This reduces the likeliness of errors and bugs.
