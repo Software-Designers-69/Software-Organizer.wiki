@@ -133,6 +133,14 @@ of the programmer.
 
 ![activityJOIN](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint2_UML/UML_Diagrams/Process%20View/activityDiagramJOIN.drawio.png)
 
+
+          Forgot Password:
+          The diagram above shows what happens when the user forgot their password and
+          how they would reset it. The user will click the forgot password button,
+          then they will have to enter their email to get the reset link.
+
+![ForgotPassword](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint2_UML/UML_Diagrams/Process%20View/activityDiagFORGOTPASS.drawio.png)
+
 * **Sequence Diagram**
 
   This diagram shows how components and objects in a system interact
