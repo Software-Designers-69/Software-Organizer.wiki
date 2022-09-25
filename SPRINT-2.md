@@ -67,6 +67,13 @@ object and how objects transition between states.
            user, then the user will accept, or the Team Admin will approve or not
            the request made by another user that they want to join the Team.
 
+![stateDiagramFORGOT](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint2_UML/UML_Diagrams/Logical%20View/stateDiagramFORGOTPASS.drawio.png)
+
+           The diagram above shows what happens when the user forgot their password and
+           how they would reset it. The user will click the forgot password button,
+           then they will have to enter their email to get the reset link.
+
+
 * **Class Diagram**  
      
 This diagram describes the types of objects in the system and the different 
