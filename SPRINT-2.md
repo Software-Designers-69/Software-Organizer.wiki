@@ -11,6 +11,7 @@ We need to meet all the client’s requirements within this sprint
 3. As a user, I want to be able to create a new password if I’ve forgotten my old one
 4. As a user, I want to be able to add a wiki to my project so I can know what it is about
 5. As a user, I want to be able to log out when I’m done doing my work so no one else can access my work
+6. As a user, I want to be able to update my details so they're always up to date.
 
 ### User Acceptance Tests
 1. Given that I am a user, when I want to keep track of a task then I must be able to create a user story
@@ -18,6 +19,7 @@ We need to meet all the client’s requirements within this sprint
 3. Given that I am a user, when I’ve forgotten my password then I must be able to reset it and create a new one
 4. Given that I am a user, when I want to add details about my project then I must be able to add a wiki
 5. Given that I am a user, when I am done with my work then I must be able to log out of my account
+6. Given that I am a user, when I want to ensure my details are up to date then I must be able to update them.
 
 ### Requirements
 • Allow users to add user stories per project and view existing user stories
@@ -29,6 +31,8 @@ We need to meet all the client’s requirements within this sprint
 • Allow users to add details to project
 
 • Allow users to log out of their accounts
+
+• Allow users to update their details
 
 
 # 2) HIGH-LEVEL ARCHITECTURE
