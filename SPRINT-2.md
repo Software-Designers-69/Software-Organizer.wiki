@@ -7,7 +7,7 @@ We need to meet all the client’s requirements within this sprint
 
 ### User Stories
 1. As a user, I want to be able to create a user story so that I can keep track of the things I need to do
-2. As a user, I want to be able to send an email to the dev team so I can query things
+2. As a user, I want to be able to send an email to the dev team or contact them that so I can query things
 3. As a user, I want to be able to create a new password if I’ve forgotten my old one
 4. As a user, I want to be able to add a wiki to my project so I can know what it is about
 5. As a user, I want to be able to log out when I’m done doing my work so no one else can access my work
