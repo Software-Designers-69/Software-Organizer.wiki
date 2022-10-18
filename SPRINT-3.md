@@ -6,33 +6,30 @@ This was the second sprint planning meeting with the client. We discussed the re
 We need to meet all the client’s requirements within this sprint
 
 ### User Stories
-1. As a user, I want to be able to create a user story so that I can keep track of the things I need to do
-2. As a user, I want to be able to send an email to the dev team or contact them that so I can query things
-3. As a user, I want to be able to create a new password if I’ve forgotten my old one
-4. As a user, I want to be able to add a wiki to my project so I can know what it is about
-5. As a user, I want to be able to log out when I’m done doing my work so no one else can access my work
-6. As a user, I want to be able to update my details so they're always up to date.
+1. As a user, I want to be able to see my user stories in a task board format so it’s easier to visualize the objectives
+2. As a user, I want to be able to update the progress of the user stories so it’s easier to track the progress of the project
+3. As a user, I want to be able to see the insights of the project so that I can see how much work my team has
+4. As a user, I want to be to upload documents to the project so they’re always safe on the project database
+5. As a user, I want to be able to add new team members to my project so more people can work on it
 
 ### User Acceptance Tests
-1. Given that I am a user, when I want to keep track of a task then I must be able to create a user story
-2. Given that I am a user, when I want to query anything on the site then I must be able to send the dev team an email
-3. Given that I am a user, when I’ve forgotten my password then I must be able to reset it and create a new one
-4. Given that I am a user, when I want to add details about my project then I must be able to add a wiki
-5. Given that I am a user, when I am done with my work then I must be able to log out of my account
-6. Given that I am a user, when I want to ensure my details are up to date then I must be able to update them.
+1. Given that I am a user, when I view my user stories then I must see them in a task board format so it’s easier to visualize
+2. Given that I am a user, when I am done with a certain user story in a certain stage then I must be able to update its progress to the next or final stage
+3. Given that I am a user, when I click on the insights tab then I must be able to see the insights for the project and my team members
+4. Given that I am a user, when I want to save a document to a project database then I must be able to upload it so it’s safe
+5. Given that I am a user, when I want more people to work on the project then I must be able to add them using their email address
+
 
 ### Requirements
-• Allow users to add user stories per project and view existing user stories
+• Create visual task board for user stories
 
-• Allow all users to send emails to the dev team
+• Allow users to add new members to project
 
-• Allow users to reset their password and update it
+• Allow users to see team members on project
 
-• Allow users to add details to project
+• Allow users to update user stories progress
 
-• Allow users to log out of their accounts
-
-• Allow users to update their details
+• Allow users to upload documents to the database
 
 
 # 2) HIGH-LEVEL ARCHITECTURE
