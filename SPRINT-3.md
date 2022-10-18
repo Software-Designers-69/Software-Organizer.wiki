@@ -1,6 +1,6 @@
 # 1) OVERVIEW
 
-This was the second sprint planning meeting with the client. We discussed the requirements that needed to be met within sprint 2. We are working on an online project and team managing platform. This will be something like Trello, Taiga or Asana.
+This was the second sprint planning meeting with the client. We discussed the requirements that needed to be met within sprint 3. We are working on an online project and team managing platform. This will be something like Trello, Taiga or Asana.
 
 ### Success Criteria
 We need to meet all the client’s requirements within this sprint
