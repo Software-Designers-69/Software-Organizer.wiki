@@ -123,7 +123,7 @@ of the programmer.
           create one. It shows that they have to click the 'Create Team' button, enter
           the required details for creating a team, and then confirm that they
           want to create a dev Team.
-![createTeam](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint4_UML/UML_Diagrams/Process%20View/activityDiagramCREATE.drawio.png)
+![createTeam](https://github.com/Software-Designers-69/Software-Organizer/blob/main/soft/src/Sprint3_UML/UML_Diagrams/Process%20View/activityDiagramCREATE.drawio.png)
 
           Join A dev Team:
           The diagram below shows how the user joins another dev Team if they want 
