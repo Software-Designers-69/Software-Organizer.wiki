@@ -1,35 +1,34 @@
-# 1) OVERVIEW
+# 1) Overview    
+This was the fourth sprint planning meeting with the client. We discussed the requirements that needed to be met within sprint 4. We would just be adding some polish to the site.  
 
-This was the second sprint planning meeting with the client. We discussed the requirements that needed to be met within sprint 3. We are working on an online project and team managing platform. This will be something like Trello, Taiga or Asana.
+### Success Criteria    
+We need to meet all the client’s requirements within this sprint.
+    
+### User Stories    
+1.	As a user, I want to be able to open any document I’ve uploaded to the project so I can read it.
+2.	As a user, I want to be to delete a document when I am done reading it, so I don’t keep outdated information.   
+3.	As a user, I want to be able to download a document so that I can view it on my local machine.
+4.	As a user, I want to be able to navigate to my social media immediately from the site so I can share my thoughts before I forget. 
+5.	As a user, I want to be able to upload a profile picture so I that I can personalize my account.
+  
+### User Acceptance Tests     
+1.	Given that I am a user, when I want to read a document I’ve uploaded, then I must be able to just open it on the site.    
+2.	Given that I am a user, when I am done reading a document then I must be able to delete it from the project.   
+3.	Given that I am a user, when I want to use a document on my local machine then I must be able to download it.  
+4.	Given that I am a user, when I want to engage in conversations on social media then I must be able to quickly navigate to social media sites from the site.    
+5.	Given that I am a user, when I want to personalise my account then I must be able to upload a profile picture for my account.  
 
-### Success Criteria
-We need to meet all the client’s requirements within this sprint
+### Requirements     
+•	Allow users to open and view documents  
+  
+•	Allow new users to delete documents    
 
-### User Stories
-1. As a user, I want to be able to see my user stories in a task board format so it’s easier to visualize the objectives
-2. As a user, I want to be able to update the progress of the user stories so it’s easier to track the progress of the project
-3. As a user, I want to be able to see the insights of the project so that I can see how much work my team has
-4. As a user, I want to be to upload documents to the project so they’re always safe on the project database
-5. As a user, I want to be able to add new team members to my project so more people can work on it
+•	Allow users to upload profile pictures
 
-### User Acceptance Tests
-1. Given that I am a user, when I view my user stories then I must see them in a task board format so it’s easier to visualize
-2. Given that I am a user, when I am done with a certain user story in a certain stage then I must be able to update its progress to the next or final stage
-3. Given that I am a user, when I click on the insights tab then I must be able to see the insights for the project and my team members
-4. Given that I am a user, when I want to save a document to a project database then I must be able to upload it so it’s safe
-5. Given that I am a user, when I want more people to work on the project then I must be able to add them using their email address
+•	Allow users to navigate to social media    
 
+•	Allow users to download documents    
 
-### Requirements
-• Create visual task board for user stories
-
-• Allow users to add new members to project
-
-• Allow users to see team members on project
-
-• Allow users to update user stories progress
-
-• Allow users to upload documents to the database
 
 
 # 2) HIGH-LEVEL ARCHITECTURE
