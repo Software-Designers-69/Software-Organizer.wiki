@@ -155,6 +155,22 @@ of the programmer.
           then they will have to enter their email to get the reset link.
 
 ![ForgotPassword](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint4_UML/UML_Diagrams/Process%20View/activityDiagFORGOTPASS.drawio.png)
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+![stateDiagramAddDoc](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint4_UML/UML_Diagrams/Process%20View/AddDocActivDiag.drawio.png)
+
+           The diagram above shows what happens when the user adds a document of
+           their choice or UML diagrams they drew.
+
+![stateDiagDeletePro](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint4_UML/UML_Diagrams/Logical%20View/DeleteProStateDiag.drawio.png)
+
+           The diagram above shows what happens when the user decides to delete their project.
+
+![stateDiagAddMem](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint4_UML/UML_Diagrams/Logical%20View/AddMemberStateDiag.drawio.png)
+
+           The diagram above shows how the user can add new team members to their project
+           by entering their email address.
+
 
 * **Sequence Diagram**
 
