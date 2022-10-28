@@ -74,6 +74,20 @@ object and how objects transition between states.
            how they would reset it. The user will click the forgot password button,
            then they will have to enter their email to get the reset link.
 
+![stateDiagramAddDoc](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint4_UML/UML_Diagrams/Logical%20View/AddDocStateDiag.drawio.png)
+
+           The diagram above shows what happens when the user adds a document of
+           their choice or UML diagrams they drew.
+
+![stateDiagDeletePro](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint4_UML/UML_Diagrams/Logical%20View/DeleteProStateDiag.drawio.png)
+
+           The diagram above shows what happens when the user decides to delete their project.
+
+![stateDiagAddMem](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint4_UML/UML_Diagrams/Logical%20View/AddMemberStateDiag.drawio.png)
+
+           The diagram above shows how the user can add new team members to their project
+           by entering their email address.
+
 
 * **Class Diagram**  
      
