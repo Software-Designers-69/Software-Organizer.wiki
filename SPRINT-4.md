@@ -88,7 +88,7 @@ object and how objects transition between states.
            The diagram above shows how the user can add new team members to their project
            by entering their email address.
 
-![stateDeleteDoc](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint4_UML/UML_Diagrams/Logical%20View/stateDeleteDoc.drawio)
+![stateDeleteDoc](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint4_UML/UML_Diagrams/Logical%20View/stateDeleteDoc.drawio.png)
 
            The diagram above shows the deletion of the document after being uploaded
 
@@ -177,7 +177,7 @@ of the programmer.
            The diagram above shows how the user can add new team members to their project
            by entering their email address.
 
-![stateDeleteDoc](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint4_UML/UML_Diagrams/Logical%20View/stateDeleteDoc.drawio)
+![stateDeleteDoc](https://github.com/Software-Designers-69/Software-Organizer/blob/main/src/Sprint4_UML/UML_Diagrams/Logical%20View/stateDeleteDoc.drawio.png)
 
            The diagram above shows the deletion of the document after being uploaded
 
